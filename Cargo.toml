@@ -1,0 +1,9 @@
+[package]
+name = "aerode-cleaner"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Aero-styled TUI that removes desktop environments on Arch Linux and CachyOS"
+
+[dependencies]
+ratatui = "0.29"
